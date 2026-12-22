@@ -134,7 +134,7 @@ export default function Index() {
               </p>
               <p>
                 I now build websites for clients, from first commit to
-                production, and I'm learning Node.js.
+                production.
               </p>
             </div>
           </div>
