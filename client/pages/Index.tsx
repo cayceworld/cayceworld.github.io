@@ -251,7 +251,6 @@ export default function Index() {
               title="Legalization Company"
               description="A responsive landing website for a legal services platform, designed to clearly present information and engage visitors. The project emphasizes clear structure, user-friendly navigation, and accessibility across devices."
               technologies={["JavaScript", "HTML", "SCSS"]}
-              liveUrl="https://work-legal-in.com/#/main"
               imageUrls={[
                 "legalin/one",
                 "legalin/two",
