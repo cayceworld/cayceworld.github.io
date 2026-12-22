@@ -302,6 +302,7 @@ export default function Index() {
               <div className="flex flex-wrap gap-3">
                 {[
                   "React",
+                  "Angular",
                   "React Router",
                   "Redux",
                   "Relay",
