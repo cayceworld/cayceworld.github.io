@@ -125,42 +125,17 @@ export default function Index() {
             <h2 className="text-3xl md:text-4xl font-bold mb-8 text-foreground">
               About Me
             </h2>
-            <h4 className="font-bold mb-2">
-              To give you an idea of who I am, here are brief answers to some
-              important questions:
-            </h4>
-            <div className="space-y-6 text-muted-foreground leading-relaxed">
-              <div>
-                <h5 className="font-bold">
-                  What is programming, and what is a software engineer?
-                </h5>
-                <p>
-                  Programming is the skill of solving problems using modern
-                  tools and technologies. A software engineer thinks critically
-                  and systematically: analyzes problems, considers options,
-                  chooses the best solution, and implements it.
-                </p>
-              </div>
-
-              <div>
-                <h5 className="font-bold">What is discipline?</h5>
-                <p>
-                  Discipline is the ability to focus on what matters and follow
-                  through on decisions. It’s about doing the work consistently,
-                  managing your time and attention, and maintaining healthy
-                  habits to stay effective.
-                </p>
-              </div>
-
-              <div>
-                <h5 className="font-bold">Why programming?</h5>
-                <p>
-                  I chose this field intentionally: beyond a natural interest in
-                  technology, I have ambitions to be part of something big and
-                  to become a professional. Programming allows me to achieve
-                  both career and personal goals.
-                </p>
-              </div>
+            <div className="space-y-4 text-muted-foreground leading-relaxed">
+              <p>
+                I'm a frontend developer based in Wrocław, Poland, working
+                mainly with React and TypeScript. I spent about two years as the
+                frontend developer at a product startup, where I built the
+                application from scratch.
+              </p>
+              <p>
+                I now build websites for clients, from first commit to
+                production, and I'm learning Node.js.
+              </p>
             </div>
           </div>
         </div>
@@ -224,10 +199,38 @@ export default function Index() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="md:col-span-2">
+              <ProjectCard
+                title="Bill Bike"
+                description="Website for an e-bike shop in Flensburg, Germany. I designed the architecture and built it solo, from first commit to production. The source code is private, and I'm happy to walk through it in an interview."
+                technologies={[
+                  "React",
+                  "TypeScript",
+                  "React Router",
+                  "Tailwind CSS",
+                  "Cloudflare Workers",
+                  "GitHub Actions",
+                ]}
+                liveUrl="https://billbike.de"
+                imageUrls={[
+                  "billbike/one",
+                  "billbike/two",
+                  "billbike/three",
+                  "billbike/four",
+                ]}
+                featuresDesc={[
+                  "Pre-rendered pages in German and English",
+                  "Bikes and photos update automatically every 2 hours during the day",
+                  "The owner edits texts in a CMS, and a build check stops broken content before it goes live",
+                  "Google reviews loaded through a server-side proxy",
+                ]}
+              />
+            </div>
+
             <ProjectCard
               title="Transport Company Landing Page"
-              description="A static landing website built for a transport company, focused on clean design and user-friendly functionality. The project demonstrates practical frontend skills with React, SCSS, and modern development tooling."
-              technologies={["JavaScript", "HTML", "SCSS"]}
+              description="A static landing website built for a transport company, focused on clean design and user-friendly functionality. Built with JavaScript, SCSS and PHP."
+              technologies={["JavaScript", "HTML", "SCSS", "PHP"]}
               githubUrl="https://github.com/cayceworld/transport-company-website"
               imageUrls={[
                 "moversbonn/one",
@@ -253,7 +256,7 @@ export default function Index() {
                 "legalin/one",
                 "legalin/two",
                 "legalin/three",
-                "legalin/four"
+                "legalin/four",
               ]}
               featuresDesc={[
                 "Multi-section landing page with smooth navigation",
@@ -298,7 +301,13 @@ export default function Index() {
                 Frameworks & Libraries
               </h3>
               <div className="flex flex-wrap gap-3">
-                {["React", "Redux", "Relay"].map((skill) => (
+                {[
+                  "React",
+                  "React Router",
+                  "Redux",
+                  "Relay",
+                  "Tailwind CSS",
+                ].map((skill) => (
                   <span
                     key={skill}
                     className="px-4 py-2 rounded-lg bg-secondary/70 text-foreground text-sm font-medium border border-border/50 hover:border-accent/50 transition-colors"
@@ -315,7 +324,14 @@ export default function Index() {
                 Tools & Technologies
               </h3>
               <div className="flex flex-wrap gap-3">
-                {["GraphQL", "Webpack", "NPM"].map((skill) => (
+                {[
+                  "GraphQL",
+                  "Vite",
+                  "Webpack",
+                  "NPM",
+                  "GitHub Actions",
+                  "Cloudflare Workers",
+                ].map((skill) => (
                   <span
                     key={skill}
                     className="px-4 py-2 rounded-lg bg-secondary/70 text-foreground text-sm font-medium border border-border/50 hover:border-accent/50 transition-colors"
